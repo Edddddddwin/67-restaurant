@@ -577,7 +577,7 @@ html{overflow-x:hidden;}
 
       <div class="story">
         <p>🎪 听说 67 广场有马戏团？你赶过去才发现，广场上根本没有马戏团——只有一家亮着霓虹灯的「67 餐厅」。🤡 <b>67 小丑</b>递上菜单：『进了 67 餐厅，就按 MJ 宇宙的规矩来——巧克力酱、牛奶、红肠套餐吃完才能走；想少吃一口，先答对化学题。』</p>
-        <p>🧔 MJ 宇宙的熟面孔都来了：门口是喊着「MJ」的<b>胖蜘蛛侠</b>，家长席是灭霸他爸<b>灭建国</b>，实验室里有<b>钢铁蛋</b>，走廊守着<b>奇异大专</b>，舞池里是<b>黑寡妇</b>，档案室藏着<b>毁灭大专</b>，操场上是<b>浩志强</b>，主菜区坐着<b>灭霸</b>，办公室里等你的正是<b>67 小丑</b>；而<b>小浣熊</b>每关帮你排除一个错误选项。</p>
+        <p>🧔 MJ 宇宙的熟面孔都来了：门口是喊着「MJ」的<b>艾慕杰</b>，家长席是灭霸他爸<b>灭建国</b>，实验室里有<b>钢铁蛋</b>，走廊守着<b>奇异大专</b>，舞池里是<b>黑寡妇</b>，档案室藏着<b>毁灭大专</b>，操场上是<b>浩志强</b>，主菜区坐着<b>灭霸</b>，办公室里等你的正是<b>67 小丑</b>；而<b>小浣熊</b>每关帮你排除一个错误选项。</p>
         <p>🐜 小声：蚁人好像又不见了……听说他躲在 67 餐厅的某个杯子后面。</p>
         <p>🧪 你是化学系的干饭人，手里只有一支笔和满脑子的化学知识。九关之后，能逃出 67 餐厅和这场 MJ 宇宙的饭局吗？</p>
       </div>
@@ -587,7 +587,7 @@ html{overflow-x:hidden;}
         <div class="rule"><span class="n">2</span><span><b>答错 / 超时 = 挨打：</b>每关敌人有专属招式（蛛丝拌面 / 家长盾墙 / 掌心炮 / 时间倒流 / 红房连招 / 毁灭魔法 / 重拳 / 无限响指 / 马戏团大喇叭），命中即扣血、连击清零。</span></div>
         <div class="rule"><span class="n">3</span><span><b>速度加成：</b>15 秒内作答，额外 +5 点伤害。</span></div>
         <div class="rule"><span class="n">4</span><span><b>小浣熊提示：</b>每关 1 次，最强信息位帮你排除一个错误选项。</span></div>
-        <div class="rule wide"><span class="n">5</span><span><b>通关九关</b>（胖蜘蛛侠 → 灭建国 → 钢铁蛋 → 奇异大专 → 黑寡妇 → 毁灭大专 → 浩志强 → 灭霸 → 67 小丑）即可逃出餐厅；中途血量归零，就只能留在后厨洗盘子了。</span></div>
+        <div class="rule wide"><span class="n">5</span><span><b>通关九关</b>（艾慕杰 → 灭建国 → 钢铁蛋 → 奇异大专 → 黑寡妇 → 毁灭大专 → 浩志强 → 灭霸 → 67 小丑）即可逃出餐厅；中途血量归零，就只能留在后厨洗盘子了。</span></div>
       </div>
 
       <div class="title-cta">
@@ -624,7 +624,7 @@ html{overflow-x:hidden;}
 
         <div class="fighter enemy" id="enemy-card">
           <div class="fighter-info">
-            <div class="fighter-name"><span id="enemy-name">胖蜘蛛侠</span><span class="role-tag enemy-tag">拦截者</span></div>
+            <div class="fighter-name"><span id="enemy-name">艾慕杰</span><span class="role-tag enemy-tag">拦截者</span></div>
             <div class="hpbar"><div class="hpbar-fill enemy-fill" id="enemy-hp-fill"></div><span class="hp-text" id="enemy-hp-text">70 / 70</span></div>
             <div class="bubble" id="enemy-taunt">MJ！先吃完这盘巧克力酱拌面，才准进下一关！</div>
           </div>
@@ -730,7 +730,7 @@ html{overflow-x:hidden;}
   <div class="overlay hidden" id="overlay-stage" role="dialog" aria-modal="true" aria-labelledby="ov-title">
     <div class="overlay-card">
       <div class="overlay-emoji" id="ov-emoji">🕷️</div>
-      <div class="overlay-title" id="ov-title">胖蜘蛛侠 被击退！</div>
+      <div class="overlay-title" id="ov-title">艾慕杰 被击退！</div>
       <div class="overlay-text" id="ov-text"></div>
       <div class="overlay-intel" id="ov-intel"></div>
       <div class="overlay-next">
@@ -773,13 +773,13 @@ const K_FACTOR = 0.8;
 const TARGET_OFFSET = 1.0;
 
 const STAGES = [
-  { key: "mj", label: "第一关 · 餐厅门口", enemy: "胖蜘蛛侠", emoji: "🕷️", hp: 50, atk: 10,
+  { key: "mj", label: "第一关 · 餐厅门口", enemy: "艾慕杰", emoji: "🕷️", hp: 50, atk: 10,
     neon: "67 广场 · 只有一家餐厅", props: ["🏮", "🚐", "🍜"],
     taunt: "MJ！先吃完这盘巧克力酱拌面，才准进下一关！",
     lowTaunt: "MJ……你的化学怎么比蛛丝还快？！",
-    defeat: "胖蜘蛛侠拍了拍肚子：『MJ……我吃不下了……』",
+    defeat: "艾慕杰拍了拍肚子：『MJ……我吃不下了……』",
     attackLine: "我加快了你的消化系统！", hurtLine: "我的遗憾就是没有在67餐厅吃到爽！",
-    intel: "门口那位胖蜘蛛侠是 MJ 宇宙的「饭搭子」，只有 50 点血，先拿他热身。",
+    intel: "门口那位艾慕杰是 MJ 宇宙的「饭搭子」，只有 50 点血，先拿他热身。",
     move: { name: "🕸️ 蛛丝拌面 · MJ 缠绕", kind: "web" } },
   { key: "jianguo", label: "第二关 · 家长席", enemy: "灭建国", emoji: "🧔", hp: 65, atk: 12,
     neon: "家长席 · 牛奶与规矩", props: ["🪑", "🥛", "🏠"],
